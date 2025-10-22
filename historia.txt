@@ -1,0 +1,174 @@
+git log -p piosenka.txt 
+commit 77270e2a8cc15097020b6a9aee53fb7c3fe39180 (HEAD -> main)
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:51:02 2025 +0200
+
+    scalenie refrenu
+
+diff --git a/piosenka.txt b/piosenka.txt
+new file mode 100644
+index 0000000..ae8cba9
+--- /dev/null
++++ b/piosenka.txt
+@@ -0,0 +1,4 @@
++Country roads, take me home
++To the place I belong
++West Virginia, mountain mama
++Take me home, country roads
+\ No newline at end of file
+
+commit d87292c2bfbbf7025b9abb34160458be0af007c4
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:43:51 2025 +0200
+
+    zmiana nazwy pliku z piosenka.txt na zwrotka1.txt
+
+diff --git a/piosenka.txt b/piosenka.txt
+deleted file mode 100644
+
+git log -p piosenka.txt 
+commit 77270e2a8cc15097020b6a9aee53fb7c3fe39180 (HEAD -> main)
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:51:02 2025 +0200
+
+    scalenie refrenu
+
+diff --git a/piosenka.txt b/piosenka.txt
+new file mode 100644
+index 0000000..ae8cba9
+--- /dev/null
++++ b/piosenka.txt
+@@ -0,0 +1,4 @@
++Country roads, take me home
++To the place I belong
++West Virginia, mountain mama
++Take me home, country roads
+\ No newline at end of file
+
+commit d87292c2bfbbf7025b9abb34160458be0af007c4
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:43:51 2025 +0200
+
+    zmiana nazwy pliku z piosenka.txt na zwrotka1.txt
+
+diff --git a/piosenka.txt b/piosenka.txt
+deleted file mode 100644
+dogorek@80a997258b81 Python_kurs % touch historia.txt
+dogorek@80a997258b81 Python_kurs % git log -p zwrotka1.txt 
+commit d87292c2bfbbf7025b9abb34160458be0af007c4
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:43:51 2025 +0200
+
+    zmiana nazwy pliku z piosenka.txt na zwrotka1.txt
+
+diff --git a/zwrotka1.txt b/zwrotka1.txt
+new file mode 100644
+index 0000000..f814a40
+--- /dev/null
++++ b/zwrotka1.txt
+@@ -0,0 +1,4 @@
++Almost Heaven, West Virginia
++Blue Ridge Mountains, Shenandoah River
++Life is old there, older than the trees
++Younger than the mountains, growin' like a breeze
+\ No newline at end of file
+
+git log -p zwrotka1.txt 
+commit d87292c2bfbbf7025b9abb34160458be0af007c4
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:43:51 2025 +0200
+
+    zmiana nazwy pliku z piosenka.txt na zwrotka1.txt
+
+diff --git a/zwrotka1.txt b/zwrotka1.txt
+new file mode 100644
+index 0000000..f814a40
+--- /dev/null
++++ b/zwrotka1.txt
+@@ -0,0 +1,4 @@
++Almost Heaven, West Virginia
++Blue Ridge Mountains, Shenandoah River
++Life is old there, older than the trees
++Younger than the mountains, growin' like a breeze
+\ No newline at end of file
+dogorek@80a997258b81 Python_kurs % git log -p zwrotka2.txt
+commit d097ee24b01996222ac55ec2d5c8d0a74bf1da56
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:42:10 2025 +0200
+
+    przeniesienie 2 zwrotki
+
+diff --git a/zwrotka2.txt b/zwrotka2.txt
+index e69de29..0357272 100644
+--- a/zwrotka2.txt
++++ b/zwrotka2.txt
+@@ -0,0 +1,4 @@
++All my memories gather 'round her
++Miner's lady, stranger to blue water
++Dark and dusty, painted on the sky
++Misty taste of moonshine, teardrop in my eye
+\ No newline at end of file
+
+commit a27984aaf84d983a0ec33f5c6fb4861ac688205a
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:36:46 2025 +0200
+
+    przeniesienie 4 refrenu
+
+diff --git a/zwrotka2.txt b/zwrotka2.txt
+new file mode 100644
+index 0000000..e69de29
+
+git log -p zwrotka3.txt
+commit 11d94d239f41a8fe2a0c664472b65a3932ed406d
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:40:38 2025 +0200
+
+    przeniesienie 3 zwrotki
+
+diff --git a/zwrotka3.txt b/zwrotka3.txt
+index e69de29..346939a 100644
+--- a/zwrotka3.txt
++++ b/zwrotka3.txt
+@@ -0,0 +1,4 @@
++I hear her voice in the mornin' hour, she calls me
++The radio reminds me of my home far away
++Drivin' down the road, I get a feelin'
++That I should've been home yesterday, yesterday
+
+commit a27984aaf84d983a0ec33f5c6fb4861ac688205a
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:36:46 2025 +0200
+
+    przeniesienie 4 refrenu
+
+diff --git a/zwrotka3.txt b/zwrotka3.txt
+new file mode 100644
+index 0000000..e69de29
+
+git log
+commit 77270e2a8cc15097020b6a9aee53fb7c3fe39180 (HEAD -> main)
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:51:02 2025 +0200
+
+    scalenie refrenu
+
+commit 6dd214b484473aa2c72334f578bcb55029202f49
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:45:31 2025 +0200
+
+    Revert "usuniecie jednej lini refrenu"
+    
+    This reverts commit 4148212a687bf9c27b744de17800cb9b100869b8.
+
+commit 4148212a687bf9c27b744de17800cb9b100869b8
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:44:24 2025 +0200
+
+    usuniecie jednej lini refrenu
+
+commit d87292c2bfbbf7025b9abb34160458be0af007c4
+Author: Ogorek <dogorek@80a997258b81.ant.amazon.com>
+Date:   Wed Oct 22 15:43:51 2025 +0200
+
+    zmiana nazwy pliku z piosenka.txt na zwrotka1.txt
